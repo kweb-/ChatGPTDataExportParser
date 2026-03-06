@@ -1,0 +1,442 @@
+[
+  {
+    "id": "11111111-0000-800b-0000-000000000001",
+    "title": "Flask REST API Setup",
+    "create_time": 1740000000.0,
+    "update_time": 1740003600.0,
+    "current_node": "node-f-04",
+    "gizmo_id": "g-p-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa01",
+    "conversation_template_id": "g-p-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa01",
+    "memory_scope": "project_enabled",
+    "async_status": null,
+    "atlas_mode_enabled": false,
+    "blocked_urls": [],
+    "context_scopes": [],
+    "conversation_id": "11111111-0000-800b-0000-000000000001",
+    "conversation_origin": null,
+    "default_model_slug": "gpt-4o",
+    "disabled_tool_ids": [],
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_do_not_remember": false,
+    "is_read_only": false,
+    "is_starred": false,
+    "is_study_mode": false,
+    "moderation_results": [],
+    "owner": "user",
+    "pinned_time": null,
+    "plugin_ids": [],
+    "safe_urls": [],
+    "sugar_item_id": null,
+    "sugar_item_visible": false,
+    "voice": null,
+    "mapping": {
+      "node-f-00": {
+        "id": "node-f-00",
+        "parent": null,
+        "children": ["node-f-01"],
+        "message": null
+      },
+      "node-f-01": {
+        "id": "node-f-01",
+        "parent": "node-f-00",
+        "children": ["node-f-02"],
+        "message": {
+          "author": { "role": "system", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["You are an expert Python web developer. Always use Flask best practices."]
+          },
+          "create_time": 1740000000.0,
+          "update_time": null,
+          "id": "node-f-01",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-f-02": {
+        "id": "node-f-02",
+        "parent": "node-f-01",
+        "children": ["node-f-03"],
+        "message": {
+          "author": { "role": "user", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["How do I set up a basic Flask REST API with a single GET endpoint that returns JSON?"]
+          },
+          "create_time": 1740000060.0,
+          "update_time": null,
+          "id": "node-f-02",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-f-03": {
+        "id": "node-f-03",
+        "parent": "node-f-02",
+        "children": ["node-f-04"],
+        "message": {
+          "author": { "role": "assistant", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["Here is a minimal Flask REST API with a GET endpoint:\n\n```python\nfrom flask import Flask, jsonify\n\napp = Flask(__name__)\n\n@app.route('/api/status', methods=['GET'])\ndef get_status():\n    return jsonify({'status': 'ok', 'version': '1.0'})\n\nif __name__ == '__main__':\n    app.run(debug=True)\n```\n\nRun with `python app.py` and visit `http://localhost:5000/api/status`."]
+          },
+          "create_time": 1740000120.0,
+          "update_time": null,
+          "id": "node-f-03",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-f-04": {
+        "id": "node-f-04",
+        "parent": "node-f-03",
+        "children": [],
+        "message": {
+          "author": { "role": "user", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["How do I add a POST endpoint that accepts JSON data?"]
+          },
+          "create_time": 1740000180.0,
+          "update_time": null,
+          "id": "node-f-04",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      }
+    }
+  },
+  {
+    "id": "22222222-0000-800b-0000-000000000002",
+    "title": "Pandas DataFrame Merge Strategies",
+    "create_time": 1739900000.0,
+    "update_time": 1739903600.0,
+    "current_node": "node-d-03",
+    "gizmo_id": "g-p-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02",
+    "conversation_template_id": "g-p-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02",
+    "memory_scope": "global_enabled",
+    "async_status": null,
+    "atlas_mode_enabled": false,
+    "blocked_urls": [],
+    "context_scopes": [],
+    "conversation_id": "22222222-0000-800b-0000-000000000002",
+    "conversation_origin": null,
+    "default_model_slug": "gpt-4o",
+    "disabled_tool_ids": [],
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_do_not_remember": false,
+    "is_read_only": false,
+    "is_starred": false,
+    "is_study_mode": false,
+    "moderation_results": [],
+    "owner": "user",
+    "pinned_time": null,
+    "plugin_ids": [],
+    "safe_urls": [],
+    "sugar_item_id": null,
+    "sugar_item_visible": false,
+    "voice": null,
+    "mapping": {
+      "node-d-00": {
+        "id": "node-d-00",
+        "parent": null,
+        "children": ["node-d-01"],
+        "message": null
+      },
+      "node-d-01": {
+        "id": "node-d-01",
+        "parent": "node-d-00",
+        "children": ["node-d-02", "node-d-branch"],
+        "message": {
+          "author": { "role": "user", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["What is the difference between merge and join in pandas?"]
+          },
+          "create_time": 1739900060.0,
+          "update_time": null,
+          "id": "node-d-01",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-d-branch": {
+        "id": "node-d-branch",
+        "parent": "node-d-01",
+        "children": [],
+        "message": {
+          "author": { "role": "assistant", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["Both merge and join combine DataFrames, but merge is more flexible. This is the earlier response that the user regenerated."]
+          },
+          "create_time": 1739900080.0,
+          "update_time": null,
+          "id": "node-d-branch",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-d-02": {
+        "id": "node-d-02",
+        "parent": "node-d-01",
+        "children": ["node-d-03"],
+        "message": {
+          "author": { "role": "assistant", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["`merge` and `join` both combine DataFrames but differ in flexibility:\n\n- **merge**: Works on any columns, supports all join types (inner, left, right, outer). This is the active regenerated response.\n- **join**: A convenience wrapper around merge, defaulting to index-on-index joins.\n\nUse `merge` when joining on non-index columns, `join` for quick index-based combinations."]
+          },
+          "create_time": 1739900120.0,
+          "update_time": null,
+          "id": "node-d-02",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-d-03": {
+        "id": "node-d-03",
+        "parent": "node-d-02",
+        "children": [],
+        "message": {
+          "author": { "role": "user", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["Can you show an example of a left join on a non-index column?"]
+          },
+          "create_time": 1739900180.0,
+          "update_time": null,
+          "id": "node-d-03",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      }
+    }
+  },
+  {
+    "id": "33333333-0000-800b-0000-000000000003",
+    "title": "MQTT Sensor Node Setup",
+    "create_time": 1739800000.0,
+    "update_time": 1739803600.0,
+    "current_node": "node-h-03",
+    "gizmo_id": "g-p-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa03",
+    "conversation_template_id": "g-p-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa03",
+    "memory_scope": "global_enabled",
+    "async_status": null,
+    "atlas_mode_enabled": false,
+    "blocked_urls": [],
+    "context_scopes": [],
+    "conversation_id": "33333333-0000-800b-0000-000000000003",
+    "conversation_origin": null,
+    "default_model_slug": "gpt-4o",
+    "disabled_tool_ids": [],
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_do_not_remember": false,
+    "is_read_only": false,
+    "is_starred": false,
+    "is_study_mode": false,
+    "moderation_results": [],
+    "owner": "user",
+    "pinned_time": null,
+    "plugin_ids": [],
+    "safe_urls": [],
+    "sugar_item_id": null,
+    "sugar_item_visible": false,
+    "voice": null,
+    "mapping": {
+      "node-h-00": {
+        "id": "node-h-00",
+        "parent": null,
+        "children": ["node-h-01"],
+        "message": null
+      },
+      "node-h-01": {
+        "id": "node-h-01",
+        "parent": "node-h-00",
+        "children": ["node-h-tool"],
+        "message": {
+          "author": { "role": "user", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["How do I publish sensor data to an MQTT broker from a Raspberry Pi?"]
+          },
+          "create_time": 1739800060.0,
+          "update_time": null,
+          "id": "node-h-01",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-h-tool": {
+        "id": "node-h-tool",
+        "parent": "node-h-01",
+        "children": ["node-h-02"],
+        "message": {
+          "author": { "role": "tool", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["Model set context updated."]
+          },
+          "create_time": 1739800070.0,
+          "update_time": null,
+          "id": "node-h-tool",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-h-02": {
+        "id": "node-h-02",
+        "parent": "node-h-tool",
+        "children": ["node-h-03"],
+        "message": {
+          "author": { "role": "assistant", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["Install the `paho-mqtt` library and use this example:\n\n```python\nimport paho.mqtt.client as mqtt\nimport json, time\n\nclient = mqtt.Client()\nclient.connect('localhost', 1883)\n\nwhile True:\n    payload = json.dumps({'temperature': 22.5, 'humidity': 60})\n    client.publish('home/sensors/living-room', payload)\n    time.sleep(5)\n```"]
+          },
+          "create_time": 1739800120.0,
+          "update_time": null,
+          "id": "node-h-02",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-h-03": {
+        "id": "node-h-03",
+        "parent": "node-h-02",
+        "children": [],
+        "message": {
+          "author": { "role": "user", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["How do I subscribe to that topic and log the data to a file?"]
+          },
+          "create_time": 1739800180.0,
+          "update_time": null,
+          "id": "node-h-03",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      }
+    }
+  },
+  {
+    "id": "44444444-0000-800b-0000-000000000004",
+    "title": "Random Unassigned Chat",
+    "create_time": 1739700000.0,
+    "update_time": 1739703600.0,
+    "current_node": "node-u-02",
+    "gizmo_id": null,
+    "conversation_template_id": null,
+    "memory_scope": "global_enabled",
+    "async_status": null,
+    "atlas_mode_enabled": false,
+    "blocked_urls": [],
+    "context_scopes": [],
+    "conversation_id": "44444444-0000-800b-0000-000000000004",
+    "conversation_origin": null,
+    "default_model_slug": "gpt-4o",
+    "disabled_tool_ids": [],
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_do_not_remember": false,
+    "is_read_only": false,
+    "is_starred": false,
+    "is_study_mode": false,
+    "moderation_results": [],
+    "owner": "user",
+    "pinned_time": null,
+    "plugin_ids": [],
+    "safe_urls": [],
+    "sugar_item_id": null,
+    "sugar_item_visible": false,
+    "voice": null,
+    "mapping": {
+      "node-u-00": {
+        "id": "node-u-00",
+        "parent": null,
+        "children": ["node-u-01"],
+        "message": null
+      },
+      "node-u-01": {
+        "id": "node-u-01",
+        "parent": "node-u-00",
+        "children": ["node-u-02"],
+        "message": {
+          "author": { "role": "user", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["What is the capital of France?"]
+          },
+          "create_time": 1739700060.0,
+          "update_time": null,
+          "id": "node-u-01",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      },
+      "node-u-02": {
+        "id": "node-u-02",
+        "parent": "node-u-01",
+        "children": [],
+        "message": {
+          "author": { "role": "assistant", "name": null, "metadata": {} },
+          "channel": null,
+          "content": {
+            "content_type": "text",
+            "parts": ["The capital of France is Paris."]
+          },
+          "create_time": 1739700120.0,
+          "update_time": null,
+          "id": "node-u-02",
+          "metadata": {},
+          "recipient": "all",
+          "status": "finished_successfully",
+          "weight": 1.0
+        }
+      }
+    }
+  }
+]

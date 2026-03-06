@@ -1,0 +1,32 @@
+# ChatGPT export shards — never commit real export data
+conversations-*.json
+!sample-data/conversations-000.json
+
+# Project ID mapping — contains your personal project names and IDs
+projectIDs.csv
+!sample-data/projectIDs.csv
+
+# Parser output — all generated session directories and index
+*/
+!parser/
+!sample-data/
+ProjectMembership.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
