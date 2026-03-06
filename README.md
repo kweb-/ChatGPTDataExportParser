@@ -15,6 +15,16 @@ navigable index — click any session link to jump straight to that conversation
 This makes it practical to browse and retrieve past ChatGPT sessions organized
 by the projects they belonged to.
 
+## Extending or Modifying This Tool
+
+The entire behavior of the parser is defined in `AI_SPEC.md` — a plain
+English specification document. **You do not need to modify any code** to
+change how the tool works. Instead, edit `AI_SPEC.md` to describe the
+behavior you want, then hand it to Claude or another AI and ask it to
+regenerate the implementation.
+
+The specification is the contribution.
+
 ---
 
 ## Use Case
@@ -217,6 +227,10 @@ g-p-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa02,Data Science
 | `session_writer.py` | Builds metadata table + transcript, writes `.md` files |
 | `index_writer.py` | Groups sessions by project, writes `ProjectMembership.md` |
 | `slugify.py` | Unicode-safe filename slug generation |
+
+The parser modules are generated from `AI_SPEC.md`. If you want different
+output behavior, modify the spec and ask an AI to regenerate the relevant
+modules — no manual coding required.
 
 ---
 
